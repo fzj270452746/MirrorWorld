@@ -1,0 +1,210 @@
+{
+  "appVersion" : "1",
+  "metadata": {
+    "name": "MirrorWorld",
+    "totalUniqueStrings": 763,
+    "categoryCounts": {
+      "accessibility_and_time": 16,
+      "game_terms": 109,
+      "level_content": 201,
+      "levels": 21,
+      "progress_and_daily": 38,
+      "replay": 21,
+      "rules_and_feedback": 137,
+      "ui": 220
+    },
+    "notes": [
+      "Duplicate text is merged and all known source locations are retained.",
+      "Swift interpolation is preserved using its original \\(expression) syntax.",
+      "Technical identifiers, asset names, font names, persistence keys, URLs, and developer-only fatal errors are excluded.",
+      "Level content includes names, subtitles, hints, tutorial messages, and campaign chapter titles/subtitles."
+    ]
+  },
+  "strings": [
+    {
+      "key": "accessibility_and_time.value.d.ago",
+      "text": "\\(days)d ago",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Date"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.value.tile.value.in.the.value.column.value",
+      "text": "\\(kind.displayName) tile \\(id.replacingOccurrences(of: \"-\", with: \" \")) in the \\(world), column \\(coordinate.column + 1), row \\(coordinate.row + 1)\\(target)",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.value.in.the.value.world.value.column.value",
+      "text": "\\(object.definition.kind.rawValue) in the \\(side.rawValue) world, \\(state), column \\(object.coordinate.column + 1), row \\(object.coordinate.row + 1)",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.value.h.ago",
+      "text": "\\(seconds / 3_600)h ago",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Date"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.value.m.ago",
+      "text": "\\(seconds / 60)m ago",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Date"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.value.moved.in.the.value.world.to.column",
+      "text": "\\(tile.kind.displayName) moved in the \\(world) world to column \\(destination.column + 1), row \\(destination.row + 1)",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.a.fragile.tile.broke",
+      "text": "A fragile tile broke",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.delayed.reflection.executed",
+      "text": "Delayed reflection executed",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.explosion.disabled.a.nearby.mechanism",
+      "text": "Explosion disabled a nearby mechanism",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.just.now",
+      "text": "Just now",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Date"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.mirror.world",
+      "text": "mirror world",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.on.a.target",
+      "text": "on a target",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.real.world",
+      "text": "real world",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.reflection.complete",
+      "text": "Reflection complete",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.reflection.queued",
+      "text": "Reflection queued",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "accessibility_and_time.tile.teleported",
+      "text": "Tile teleported",
+      "category": "accessibility_and_time",
+      "sources": [
+        "Utilities-Accessibility"
+      ]
+    },
+    {
+      "key": "game_terms.a.glass.tile.shattered",
+      "text": "A glass tile shattered.",
+      "category": "game_terms",
+      "sources": [
+        "Game-GameEvent"
+      ]
+    },
+    {
+      "key": "game_terms.a.tile.crossed.an.active.laser",
+      "text": "A tile crossed an active laser.",
+      "category": "game_terms",
+      "sources": [
+        "Game-GameEvent"
+      ]
+    },
+    {
+      "key": "game_terms.a.tile.fell.beyond.the.world",
+      "text": "A tile fell beyond the world.",
+      "category": "game_terms",
+      "sources": [
+        "Game-GameEvent"
+      ]
+    },
+    {
+      "key": "game_terms.both.worlds.move.in.the.same.direction",
+      "text": "Both worlds move in the same direction.",
+      "category": "game_terms",
+      "sources": [
+        "Game-MirrorRuleKind"
+      ]
+    },
+    {
+      "key": "game_terms.broken",
+      "text": "BROKEN",
+      "category": "game_terms",
+      "sources": [
+        "Game-MirrorRuleKind"
+      ]
+    },
+    {
+      "key": "game_terms.broken.mirror",
+      "text": "Broken Mirror",
+      "category": "game_terms",
+      "sources": [
+        "Game-MirrorRuleKind",
+        "Rules-RuleExplanation"
+      ]
+    },
+    {
+      "key": "game_terms.check.the.destination.cell.and.remember.the.mirror",
+      "text": "Check the destination cell and remember the mirror's translated direction.",
+      "category": "game_terms",
+      "sources": [
+        "Game-FailureReason"
+      ]
+    }
+  ]
+}

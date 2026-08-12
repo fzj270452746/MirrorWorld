@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "First Reflection",
+      "subtitle": "Learn to think in two worlds",
+      "startLevel": 1,
+      "levelCount": 15,
+      "boardSizes": [4, 5],
+      "rules": ["perfect"],
+      "tileKinds": ["simple", "heavy"],
+      "objectKinds": ["wall", "pressurePlate"],
+      "baseMoveLimit": 8,
+      "colorHex": "55D8C7"
+    },
+    {
+      "id": 2,
+      "title": "Opposite Current",
+      "subtitle": "Reverse instinct to move forward",
+      "startLevel": 16,
+      "levelCount": 20,
+      "boardSizes": [5, 6],
+      "rules": ["horizontal", "vertical"],
+      "tileKinds": ["simple", "heavy", "ice"],
+      "objectKinds": ["wall", "iceFloor", "oneWayDoor"],
+      "baseMoveLimit": 11,
+      "colorHex": "75A7FF"
+    },
+    {
+      "id": 3,
+      "title": "A Second Behind",
+      "subtitle": "Plan for the echo of every choice",
+      "startLevel": 36,
+      "levelCount": 20,
+      "boardSizes": [5, 6],
+      "rules": ["delayed", "echo"],
+      "tileKinds": ["simple", "ice", "sticky"],
+      "objectKinds": ["clock", "pressurePlate", "conveyor"],
+      "baseMoveLimit": 13,
+      "colorHex": "FFB45E"
+    },
+    {
+      "id": 4,
+      "title": "Turn the Glass",
+      "subtitle": "Rotation reshapes every route",
+      "startLevel": 56,
+      "levelCount": 20,
+      "boardSizes": [6, 7],
+      "rules": ["rotated", "horizontal", "vertical"],
+      "tileKinds": ["simple", "metal", "glass", "mirror"],
+      "objectKinds": ["rotatingPlatform", "mirrorGate", "laser", "wall"],
+      "baseMoveLimit": 15,
+      "colorHex": "FF7EA8"
+    },
+    {
+      "id": 5,
+      "title": "Unstable Surface",
+      "subtitle": "Read the rhythm of a changing mirror",
+      "startLevel": 76,
+      "levelCount": 15,
+      "boardSizes": [6, 7],
+      "rules": ["random", "broken"],
+      "tileKinds": ["simple", "shadow", "glass", "teleport"],
+      "objectKinds": ["portal", "fog", "movingWall", "switchButton"],
+      "baseMoveLimit": 17,
+      "colorHex": "5BE28C"
+    },
+    {
+      "id": 6,
+      "title": "Fields of Force",
+      "subtitle": "Physics joins the reflection",
+      "startLevel": 91,
+      "levelCount": 15,
+      "boardSizes": [7, 8],
+      "rules": ["oneWay", "echo", "rotated"],
+      "tileKinds": ["heavy", "metal", "ice", "explosive"],
+      "objectKinds": ["gravityZone", "magneticField", "spring", "conveyor"],
+      "baseMoveLimit": 19,
+      "colorHex": "A88BFF"
+    },
+    {
+      "id": 7,
+      "title": "Ghost Geometry",
+      "subtitle": "Trust paths that refuse to stay",
+      "startLevel": 106,
+      "levelCount": 10,
+      "boardSizes": [7, 8],
+      "rules": ["ghost", "delayed", "random"],
+      "tileKinds": ["shadow", "mirror", "teleport", "glass"],
+      "objectKinds": ["fog", "portal", "clock", "mirrorGate"],
+      "baseMoveLimit": 21,
+      "colorHex": "B9B5FF"
+    },
+    {
+      "id": 8,
+      "title": "Mirror Crown",
+      "subtitle": "Master every law at once",
+      "startLevel": 116,
+      "levelCount": 5,
+      "boardSizes": [8],
+      "rules": ["perfect", "horizontal", "vertical", "delayed", "rotated", "random", "broken", "echo", "ghost"],
+      "tileKinds": ["simple", "heavy", "ice", "sticky", "metal", "glass", "shadow", "mirror", "teleport", "explosive"],
+      "objectKinds": ["wall", "portal", "laser", "movingWall", "gravityZone", "oneWayDoor", "rotatingPlatform", "spring", "magneticField", "clock", "conveyor"],
+      "baseMoveLimit": 24,
+      "colorHex": "FFD166"
+    }
+  ]
+}
+
